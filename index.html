@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Довідник HTML-тегів</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Довідник HTML-тегів</h1>
+    <p>Навчальна шпаргалка з прикладами HTML</p>
+</header>
+
+<nav>
+    <a href="#text">Текст</a>
+    <a href="#links">Посилання</a>
+    <a href="#lists">Списки</a>
+    <a href="#images">Зображення</a>
+    <a href="#practice">Практика</a>
+</nav>
+<main>
+
+    <section id="text">
+        <h2>1. Теги для роботи з текстом</h2>
+
+        <h3>Тег h1</h3>
+        <p>Створює головний заголовок.</p>
+        <code>&lt;h1&gt;Мій заголовок&lt;/h1&gt;</code>
+        <h1>Мій заголовок</h1>
+
+        <h3>Тег p</h3>
+        <p>Створює звичайний абзац.</p>
+        <code>&lt;p&gt;Мій текст&lt;/p&gt;</code>
+        <p>Мій текст</p>
+
+        <h3>Тег b</h3>
+        <p>Робить текст жирним.</p>
+        <code>&lt;b&gt;Жирний текст&lt;/b&gt;</code>
+        <b>Жирний текст</b>
+    </section>
+
+    <section id="links">
+        <h2>2. Посилання</h2>
+        <p>Тег a створює посилання.</p>
+        <code>&lt;a href="#"&gt;Натисни тут&lt;/a&gt;</code>
+        <p><a href="#">Натисни тут</a></p>
+    </section>
+
+    <section id="lists">
+        <h2>3. Списки</h2>
+        <p>Тег ul створює список:</p>
+        <code>&lt;ul&gt;&lt;li&gt;Елемент&lt;/li&gt;&lt;/ul&gt;</code>
+        <ul>
+            <li>Перший елемент</li>
+            <li>Другий елемент</li>
+            <li>Третій елемент</li>
+        </ul>
+    </section>
+<section id="images">
+        <h2>4. Зображення</h2>
+        <p>Тег img додає зображення на сторінку.</p>
+        <code>&lt;img src="photo.jpg" alt="Фото"&gt;</code>
+    </section>
+
+    <section id="practice">
+        <h2>5. Практична робота з JavaScript</h2>
+
+        <p id="demo">Натисни кнопку, щоб змінити текст.</p>
+
+        <button onclick="changeText()">Змінити текст</button>
+
+        <button onclick="changeColor()">Змінити колір</button>
+
+        <button onclick="addElement()">Додати елемент</button>
+
+        <div id="newElement"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Виконав: Мошкевич Владислав Русланович</p>
+    <p>Тема №19. Довідник HTML-тегів</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
