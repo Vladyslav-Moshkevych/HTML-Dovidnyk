@@ -1,122 +1,37 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+const menuButton = document.querySelector(".menu-toggle");
+const mainNav = document.querySelector("#main-nav");
+
+// Відкриття та закриття мобільного меню
+menuButton.addEventListener("click", function () {
+    const isOpen = mainNav.classList.toggle("open");
+
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.textContent = isOpen ? "✕ Закрити меню" : "☰ Меню";
+});
+
+// Закриття меню після натискання на посилання
+mainNav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        mainNav.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.textContent = "☰ Меню";
+    });
+});
+
+// Зміна тексту
+function changeText() {
+    document.getElementById("demo").innerText =
+        "Текст успішно змінено за допомогою JavaScript!";
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f0f2f5;
-    color: #333;
-    line-height: 1.6;
+// Зміна кольору
+function changeColor() {
+    document.getElementById("demo").style.color = "blue";
 }
 
-header {
-    background: linear-gradient(135deg, #263b80, #4776c7);
-    color: white;
-    text-align: center;
-    padding: 40px 20px;
-}
-
-header h1 {
-    font-size: 36px;
-    margin-bottom: 10px;
-}
-
-header p {
-    font-size: 18px;
-}
-
-nav {
-    background: #192b60;
-    padding: 15px;
-    text-align: center;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 15px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #ffd166;
-}
-main {
-    max-width: 1000px;
-    margin: 30px auto;
-    padding: 0 20px;
-}
-
-section {
-    background: white;
-    padding: 25px;
-    margin-bottom: 25px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
-}
-
-section h2 {
-    color: #263b80;
-    margin-bottom: 15px;
-    border-bottom: 2px solid #4776c7;
-    padding-bottom: 10px;
-}
-
-section h3 {
-    margin-top: 20px;
-    color: #4776c7;
-}
-
-section p {
-    margin: 10px 0;
-}
-
-code {
-    display: block;
-    background: #e9edf5;
-    padding: 12px;
-    margin: 10px 0;
-    border-radius: 6px;
-    color: #263b80;
-}
-button {
-    background: #315da8;
-    color: white;
-    border: none;
-    padding: 12px 20px;
-    margin: 8px 5px;
-    border-radius: 7px;
-    cursor: pointer;
-    font-size: 15px;
-}
-
-button:hover {
-    background: #192b60;
-}
-
-#newElement {
-    margin-top: 15px;
-    color: #263b80;
-    font-weight: bold;
-}
-
-footer {
-    background: #192b60;
-    color: white;
-    text-align: center;
-    padding: 25px;
-    margin-top: 30px;
-}
-
-@media (max-width: 600px) {
-    header h1 {
-        font-size: 26px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 5px;
-    }
+// Додавання нового елемента
+function addElement() {
+    let newText = document.createElement("p");
+    newText.innerText = "Цей елемент створений за допомогою JavaScript!";
+    document.getElementById("newElement").appendChild(newText);
 }
