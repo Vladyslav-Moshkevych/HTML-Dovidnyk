@@ -156,7 +156,6 @@ footer p {
     overflow-wrap: anywhere;
 }
 
-/* Планшети */
 @media (min-width: 768px) and (max-width: 1023px) {
     main {
         width: min(100% - 40px, 900px);
@@ -171,7 +170,6 @@ footer p {
     }
 }
 
-/* Смартфони */
 @media (max-width: 767px) {
     header {
         padding: 26px 14px;
@@ -220,7 +218,6 @@ footer p {
     }
 }
 
-/* Дуже вузькі екрани */
 @media (max-width: 380px) {
     main {
         width: calc(100% - 16px);
